@@ -20,4 +20,4 @@ i probably won't answer but one way is to leave like a issue on [here](https://g
 * gmod nowadays comes with cs:s and ep1/ep2 content, the one issue is to enable this built-in stuff you have to DISABLE "Counter-Strike: Source" and "Half-Life 2 and Episodes" in the little "games" menu for some reason.
 * oh right i'm rambling a lot
 * so anyways would you like to hear my conspiracy theory about how tom nook is violating several labor la-
-![guy with red string and pieces of paper on like a conspiracy board thing](/assets/insaneguy.png)
+![guy with red string and pieces of paper on like a conspiracy board thing](/assets/insaneguy.webp)
